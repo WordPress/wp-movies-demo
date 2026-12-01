@@ -27,12 +27,19 @@
 		"@wordpress/interactivity": "^8.0.0"
 	},
 	"overrides": {
+		"@wordpress/env": {
+			"rimraf": "^6.1.4"
+		},
+		"archiver-utils": {
+			"glob": "^14.0.6"
+		},
 		"copy-webpack-plugin": {
 			"serialize-javascript": "^7.1.4"
 		},
 		"isomorphic-git": "^1.38.8",
 		"katex": "^0.19.1",
 		"markdownlint-cli": {
+			".": "^0.50.1",
 			"js-yaml": "^5.5.0"
 		},
 		"qs": "^6.17.0",

@@ -31,7 +31,7 @@
 			"rimraf": "^6.1.4"
 		},
 		"archiver-utils": {
-			"glob": "^14.0.6"
+			"glob": "^15.0.14"
 		},
 		"copy-webpack-plugin": {
 			"serialize-javascript": "^7.1.4"
@@ -43,6 +43,11 @@
 			"js-yaml": "^5.5.0"
 		},
 		"qs": "^6.17.0",
-		"smol-toml": "^1.9.1"
+		"smol-toml": "^1.9.1",
+		"svgo": {
+			"css-select": "^7.0.0",
+			"css-what": "^8.1.0"
+		},
+		"ws@8": "^8.23.4"
 	}
 }
